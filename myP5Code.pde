@@ -12,6 +12,28 @@ void draw(){
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
   
+  //Ryan's head
+  fill(250, 219, 200);
+  ellipse(200,170,130,170);
+
+  //Ryan's eyebrow
+  fill(107, 85, 70);
+  strokeWeight(3);
+  line(174,120,217,120);
+
+  //Ryan's sclera
+  fill(250, 252, 252);
+  ellipse(200,150,55,20);
+
+  //Ryan's iris
+  fill(78, 115, 122);
+  ellipse(200,150,20,-20);
+
+  //Ryan's mouth
+  fill();
+  line
+
+
 
   
 
